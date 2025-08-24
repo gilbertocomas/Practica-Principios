@@ -9,6 +9,6 @@ public class ProductService
 
     public void DeleteProduct(int productId)
     {
-        Console.WriteLine($" Producto {productId} eliminado con exito");
+        Console.WriteLine($"Producto '{productId}' eliminado con exito.");
     }
 }

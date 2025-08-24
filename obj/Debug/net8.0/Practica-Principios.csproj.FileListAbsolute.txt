@@ -1,0 +1,15 @@
+/home/gilbertocomas/Escritorio/Practica-Principios/bin/Debug/net8.0/Practica-Principios
+/home/gilbertocomas/Escritorio/Practica-Principios/bin/Debug/net8.0/Practica-Principios.deps.json
+/home/gilbertocomas/Escritorio/Practica-Principios/bin/Debug/net8.0/Practica-Principios.runtimeconfig.json
+/home/gilbertocomas/Escritorio/Practica-Principios/bin/Debug/net8.0/Practica-Principios.dll
+/home/gilbertocomas/Escritorio/Practica-Principios/bin/Debug/net8.0/Practica-Principios.pdb
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.GeneratedMSBuildEditorConfig.editorconfig
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.AssemblyInfoInputs.cache
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.AssemblyInfo.cs
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.csproj.CoreCompileInputs.cache
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.sourcelink.json
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.dll
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/refint/Practica-Principios.dll
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.pdb
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/Practica-Principios.genruntimeconfig.cache
+/home/gilbertocomas/Escritorio/Practica-Principios/obj/Debug/net8.0/ref/Practica-Principios.dll

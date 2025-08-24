@@ -20,18 +20,21 @@ static void EjercicioUno()
 
     var restaurant = new RestaurantBill();
     var total = restaurant.CalculateTotal(prices, porcentaje);
-
+        
     Console.WriteLine($"Total a pagar (con propina del {porcentaje}%): " + total);
 }
 static void EjercicioDos()
 {
     var empleado = new Payroll();
-
+    
     Console.WriteLine("Seleccione el tipo de empleado: (1: Tiempo Completo, 2: Medio Tiempo) ");
     int tipoEmpleado = int.Parse(Console.ReadLine());
+    
+    Console.WriteLine("Ingrese el salario base: ");
+    decimal salario = decimal.Parse(Console.ReadLine());
 
     decimal salarioNeto;
-
+    
     if (tipoEmpleado == 1)
     {
         Console.WriteLine("Ingrese el salario base: ");
@@ -42,15 +45,15 @@ static void EjercicioDos()
     {
         decimal precioHora;
         int cantidadHoras;
-
+        
         Console.WriteLine("Ingrese el precio de la hora: ");
         precioHora = decimal.Parse(Console.ReadLine());
         Console.WriteLine("Ingrese la cantidad de horas trabajadas: ");
         cantidadHoras = int.Parse(Console.ReadLine());
-
+        
         salarioNeto = empleado.CalculateSalaryForPartTime(precioHora, cantidadHoras);
     }
-
+    
     Console.WriteLine($"Salario neto despues de impuestos y bono: {salarioNeto}");
 }
 static void EjercicioTres()
@@ -81,15 +84,15 @@ static void EjercicioCuatro()
 
     var notificacion = new NotificationService();
     var log = new LogNotification();
-
+    
     Console.WriteLine("Ingrese el mensaje que desea enviar.");
     var mensaje = Console.ReadLine();
-
+    
     if (input == "1")
     {
         Console.WriteLine("Ingrese su email: ");
         var email = Console.ReadLine();
-
+        
         notificacion.SendEmail(mensaje, email);
     }
     else
@@ -98,7 +101,7 @@ static void EjercicioCuatro()
         var numero = Console.ReadLine();
         notificacion.SendSms(mensaje, numero);
     }
-
+    
     log.Log(mensaje);
 }
 #endregion
