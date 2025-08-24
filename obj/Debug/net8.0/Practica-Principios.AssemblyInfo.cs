@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Practica-Principios")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac24c8a958cc88b255429d986af910dfe9052c68")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+350021d444c9a6ba4d5e3bc15949b05b9a77dc3f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Practica-Principios")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Practica-Principios")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

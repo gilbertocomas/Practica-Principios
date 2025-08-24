@@ -30,9 +30,6 @@ static void EjercicioDos()
     Console.WriteLine("Seleccione el tipo de empleado: (1: Tiempo Completo, 2: Medio Tiempo) ");
     int tipoEmpleado = int.Parse(Console.ReadLine());
     
-    Console.WriteLine("Ingrese el salario base: ");
-    decimal salario = decimal.Parse(Console.ReadLine());
-
     decimal salarioNeto;
     
     if (tipoEmpleado == 1)
